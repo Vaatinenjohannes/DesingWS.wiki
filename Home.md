@@ -10,7 +10,7 @@ Ytimiä | 4
 Verkkokortti | NAT
 Kiintolevy | 60 GB (split)
 
-Käyttöjärjestelmä: windows 10 Enterprize `21H1` sekä VMwaretools:n laiteohjaimet
+Käyttöjärjestelmä: windows 10 Enterprise `21H1` sekä VMwaretools:n laiteohjaimet
 
 Käyttäjätunnus `admin` , salasanaa ei tarvita
 
@@ -26,3 +26,4 @@ OBS-studio | C:\Program Files\obs-studio\
 WinScp | C:\Program Files (x86)\WinSCP\
 Github Desktop | C:\Users\admin\AppData\Local\GitHubDesktop\
 7zip | C:\Program Files\7-Zip\
+Storyboarder | C:\Program Files\Storyboarder\
