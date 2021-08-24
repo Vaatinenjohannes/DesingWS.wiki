@@ -23,3 +23,6 @@ FireFox | C:\Program Files\Mozilla Firefox\
 Sharex | C:\Program Files\ShareX\
 Draw.io Desktop | C:\Program Files\draw.io\
 OBS-studio | C:\Program Files\obs-studio\
+WinScp | C:\Program Files (x86)\WinSCP\
+Github Desktop | C:\Users\admin\AppData\Local\GitHubDesktop\
+7zip | C:\Program Files\7-Zip\
