@@ -1,0 +1,25 @@
+# DesingWS dokumentaatio
+DesingWS on VMware 16 virtuaalikone multimedia- ja suunnittelutöiden tekemiseen. 
+
+Virtuaalikoneen asetukset ilmenevät seuraavasta  taulukost
+
+| Asetus | Arvo |
+|---|---|
+Ram | 8 GB
+Ytimiä | 4
+Verkkokortti | NAT
+Kiintolevy | 60 GB (split)
+
+Käyttöjärjestelmä: windows 10 Enterprize `21H1` sekä VMwaretools:n laiteohjaimet
+
+Käyttäjätunnus `admin` , salasanaa ei tarvita
+
+## Asennetut sovellukset
+
+| Sovellus | Asennushakemisto |
+|---|---|
+Chrome | C:\Program Files\Google\Chrome\Application\
+FireFox | C:\Program Files\Mozilla Firefox\
+Sharex | C:\Program Files\ShareX\
+Draw.io Desktop | C:\Program Files\draw.io\
+OBS-studio | C:\Program Files\obs-studio\
