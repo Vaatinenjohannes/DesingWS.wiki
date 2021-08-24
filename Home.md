@@ -27,3 +27,4 @@ WinScp | C:\Program Files (x86)\WinSCP\
 Github Desktop | C:\Users\admin\AppData\Local\GitHubDesktop\
 7zip | C:\Program Files\7-Zip\
 Storyboarder | C:\Program Files\Storyboarder\
+Microsoft office | C:\Program Files\Microsoft Office\Office16\
