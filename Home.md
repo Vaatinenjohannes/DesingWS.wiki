@@ -28,3 +28,14 @@ Github Desktop | C:\Users\admin\AppData\Local\GitHubDesktop\
 7zip | C:\Program Files\7-Zip\
 Storyboarder | C:\Program Files\Storyboarder\
 Microsoft office | C:\Program Files\Microsoft Office\Office16\
+
+### Microsoft office 2016 
+Toimistosovelluksista asennettiin 32 b versiot. Sovellukset asennettiin kokonaisuudessaa paikallisesti suoritettavaksi (Run a11 from my computer). Paketista asennettiin seuraavat sovellukset:
+
+* Access
+* Excel
+* Word
+* Powerpoint
+* Office Tools
+* office shared features
+* Visio viewer
